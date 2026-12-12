@@ -2,7 +2,7 @@
 
 Проверяемые карточки научных статей об ИИ. Пробная версия.
 
-Сайт: https://sverka.novacortex-maia.workers.dev (адрес рабочий после первой публикации)
+Сайт: https://sverka.novacortex-maia.workers.dev 
 
 ## Что это
 
